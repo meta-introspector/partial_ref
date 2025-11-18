@@ -1,4 +1,4 @@
-[workspace]
+#[workspace]
 members = [
     "partial_ref",
     "partial_ref_derive",
